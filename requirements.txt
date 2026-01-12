@@ -1,0 +1,18 @@
+#source .venv/bin/activate
+#uv add -r requirements.txt  
+#uv add ipykernel 
+langchain
+langchain-core
+langchain-community
+
+pypdf
+pymupdf
+
+#for embeddings and DB
+sentence-transformers
+faiss-cpu
+chromadb
+
+#LLM
+langchain-groq
+python-dotenv
